@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose ps)",
+      "Bash(curl -s http://localhost:8080/customers)",
+      "Bash(python3 -m json.tool)",
+      "Bash(__NEW_LINE_aa4b2a44b2f274da__ echo \"\")",
+      "Bash(curl -s http://localhost:8080/customer/name/Steve)",
+      "Bash(__NEW_LINE_a8417e0dd5a45669__ echo \"\")",
+      "Bash(curl -s -w \"\\\\nHTTP Status: %{http_code}\" http://localhost:8080/customer/name/Unknown)"
+    ]
+  }
+}
