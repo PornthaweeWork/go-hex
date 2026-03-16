@@ -1,0 +1,9 @@
+# Config (contains credentials)
+config.yaml
+
+# Binary
+*.exe
+main
+
+# OS
+.DS_Store
